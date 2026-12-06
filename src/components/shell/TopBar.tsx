@@ -11,22 +11,20 @@ interface TopBarProps {
 export function TopBar({ studentName, term }: TopBarProps) {
   return (
     <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]/95 px-4 backdrop-blur lg:px-6">
-      <div className="flex items-center gap-3">
-        <div className="flex items-center gap-2">
-          <Link href="/" title="Go to Home" className="flex items-center">
-            <img
-              src="/logo.png"
-              alt="Masters' Union University"
-              className="h-7 w-auto object-contain"
-            />
-          </Link>
-          <span className="hidden rounded border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2 py-0.5 text-xs text-[var(--text-muted)] sm:inline-block">
-            Term {term}
-          </span>
-        </div>
+      <div className="flex items-center gap-2 lg:hidden">
+        <Link href="/" title="Go to Home" className="flex items-center">
+          <img
+            src="/logo.png"
+            alt="Masters' Union University"
+            className="h-7 w-auto object-contain"
+          />
+        </Link>
+        <span className="rounded border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2 py-0.5 text-xs text-[var(--text-muted)]">
+          Term {term}
+        </span>
       </div>
 
-      <div className="flex items-center gap-3">
+      <div className="ml-auto flex items-center gap-3">
         <div className="hidden items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs text-[var(--text-muted)] md:flex md:w-72">
           <Search className="h-3.5 w-3.5" />
           <span>Type to search...</span>

@@ -15,19 +15,20 @@ interface AppShellProps {
 
 export function AppShell({ student, children }: AppShellProps) {
   return (
-    <div className="flex min-h-screen flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
-      <TopBar
+    <div className="flex min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+      <Sidebar
         studentName={student.name}
+        cohort={student.cohort}
+        section={student.section}
         term={student.term}
-        points={student.points}
       />
-      <div className="flex min-w-0 flex-1">
-        <Sidebar
+      <div className="flex min-w-0 flex-1 flex-col pb-16 lg:pb-0">
+        <TopBar
           studentName={student.name}
-          cohort={student.cohort}
-          section={student.section}
+          term={student.term}
+          points={student.points}
         />
-        <main className="mx-auto w-full min-w-0 max-w-7xl flex-1 p-4 pb-20 lg:p-8">
+        <main className="mx-auto w-full max-w-7xl flex-1 p-4 lg:p-8">
           {children}
         </main>
       </div>
