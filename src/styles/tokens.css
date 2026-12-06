@@ -1,0 +1,50 @@
+:root {
+  /* Surfaces: warm-neutral near-black, tinted toward the gold accent (no pure #000/#fff) */
+  --bg-canvas: #0d0d0c;
+  --bg-surface: #141413;
+  --bg-elevated: #1b1b19;
+  --bg-hover: #242421;
+
+  /* Borders */
+  --border-subtle: rgba(255, 244, 214, 0.08);
+  --border-strong: rgba(255, 244, 214, 0.18);
+
+  /* Text. Secondary/muted clear 4.5:1 on every surface above */
+  --text-primary: #f6f4ee;
+  --text-secondary: #b9b6ab;
+  --text-muted: #8f8c82;
+
+  /* Brand accent: Masters' Union gold (matches Coach #FFC61C family) */
+  --accent-primary: #ffc61c;
+  --accent-primary-hover: #ffd54d;
+  --accent-soft: rgba(255, 198, 28, 0.12);
+  --accent-ink: #1a1400; /* text on solid gold */
+
+  /* Ally / AI: one cool counter-accent, used only for Ally surfaces */
+  --ally: #2dd4a7;
+  --ally-soft: rgba(45, 212, 167, 0.12);
+  --ally-ink: #04201a;
+
+  /* Semantic */
+  --status-success: #4ade80;
+  --status-warning: #f59e0b;
+  --status-danger: #ff6b6b;
+  --status-info: #60a5fa;
+
+  /* Type scale (floor is 12px: nothing in the product is smaller) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+
+  /* Shape + depth */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-raised: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
