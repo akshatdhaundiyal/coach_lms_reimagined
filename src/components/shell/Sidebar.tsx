@@ -21,7 +21,7 @@ export function Sidebar({ studentName }: SidebarProps) {
     .slice(0, 2);
 
   return (
-    <aside className="hidden lg:flex lg:w-16 lg:flex-col lg:items-center lg:border-r lg:border-[var(--border-subtle)] lg:bg-[var(--bg-surface)] lg:py-3">
+    <aside className="hidden lg:sticky lg:top-14 lg:flex lg:h-[calc(100vh-3.5rem)] lg:w-16 lg:shrink-0 lg:flex-col lg:items-center lg:border-r lg:border-[var(--border-subtle)] lg:bg-[var(--bg-surface)] lg:py-3">
       <nav className="flex flex-1 flex-col items-center gap-2 overflow-y-auto py-2">
         {NAV_ITEMS.map((item) => {
           const isActive =

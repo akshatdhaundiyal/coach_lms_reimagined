@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Bell, Globe, Menu, QrCode, Search, User } from "lucide-react";
+import { Bell, Globe, QrCode, Search, User } from "lucide-react";
 import { CoachIcon } from "@/components/ui/CoachIcon";
 
 interface TopBarProps {
@@ -12,13 +12,6 @@ export function TopBar({ studentName, term }: TopBarProps) {
   return (
     <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]/95 px-4 backdrop-blur lg:px-6">
       <div className="flex items-center gap-3">
-        <button
-          type="button"
-          aria-label="Toggle menu"
-          className="rounded-lg p-1.5 text-[var(--text-secondary)] hover:bg-[var(--bg-hover)] hover:text-[var(--text-primary)]"
-        >
-          <Menu className="h-5 w-5" />
-        </button>
         <div className="flex items-center gap-2">
           <Link href="/" title="Go to Home" className="flex items-center">
             <img
